@@ -1,0 +1,30 @@
+/* css/main.css */
+
+/* 1. Importa as variáveis (Design System) */
+@import url('variables.css');
+
+/* 2. Importa o leiaute (Grid e Estrutura) */
+@import url('layout.css');
+
+/* 3. Importa os componentes (Botões, Cards, etc) */
+@import url('components.css');
+
+/* 4. Importa a responsividade (Breakpoints - DEVE VIR POR ÚLTIMO) */
+@import url('responsive.css');
+
+
+/* --- Estilos Globais Básicos --- */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--fonte-familia-base);
+  font-size: var(--fonte-tam-base);
+  color: var(--cor-neutra-escura);
+  background-color: var(--cor-neutra-fundo);
+  -webkit-font-smoothing: antialiased; /* Melhora renderização de fontes */
+  -moz-osx-font-smoothing: grayscale;
+}

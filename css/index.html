@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrega II - CSS Moderno</title>
+  
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar container">
+      <a href="index.html" class="nav-logo">MeuProjeto</a>
+      
+      <button class="hamburger" id="hamburger-btn" aria-label="Abrir menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-item">
+          <a href="#home" class="nav-link">Home</a>
+        </li>
+        <li class="nav-item">
+          <a href="#sobre" class="nav-link">Sobre</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a href="#projetos" class="nav-link">Projetos ▼</a>
+          <ul class="dropdown-menu">
+            <li><a href="#">Projeto 1</a></li>
+            <li><a href="#">Projeto 2</a></li>
+            <li><a href="#">Projeto 3</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a href="#contato" class="nav-link btn btn-primary">Contato</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="projetos" class="container">
+      <h2>Meus Projetos</h2>
+      <div class="row">
+        
+        <div class="col-xs-12 col-md-6 col-lg-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/400x200" alt="Placeholder do projeto" class="card-img">
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="badge badge-primary">HTML</span>
+                <span class="badge badge-secondary">CSS</span>
+              </div>
+              <h3 class="card-title">Projeto 1</h3>
+              <p class="card-text">Descrição breve do projeto, mostrando o uso do flex-grow para empurrar o botão para baixo.</p>
+              <a href="#" class="btn btn-secondary">Ver Detalhes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xs-12 col-md-6 col-lg-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/400x200" alt="Placeholder do projeto" class="card-img">
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="badge badge-primary">JavaScript</span>
+              </div>
+              <h3 class="card-title">Projeto 2</h3>
+              <p class="card-text">Outro projeto interessante com uma descrição um pouco mais curta.</p>
+              <a href="#" class="btn btn-secondary">Ver Detalhes</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xs-12 col-md-6 col-lg-4">
+          <div class="card">
+            <img src="https://via.placeholder.com/400x200" alt="Placeholder do projeto" class="card-img">
+            <div class="card-body">
+              <div class="card-tags">
+                <span class="badge badge-secondary">Design</span>
+              </div>
+              <h3 class="card-title">Projeto 3</h3>
+              <p class="card-text">Este card aparecerá ao lado em desktops, mas em tablets ocupará 50% e em mobile 100%.</p>
+              <a href="#" class="btn btn-secondary">Ver Detalhes</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Componentes</h2>
+      <div class="alert alert-success">
+        <strong>Sucesso!</strong> Isso é um componente de alerta (alert).
+      </div>
+      <div class="alert alert-danger">
+        <strong>Erro!</strong> Isso é um alerta de perigo para feedback.
+      </div>
+      <div>
+        <button class="btn btn-primary">Botão Primário</button>
+        <button class="btn btn-secondary">Botão Secundário</button>
+        <button class="btn btn-primary" disabled>Botão Desabilitado</button>
+      </div>
+    </section>
+
+    <section id="contato" class="container">
+      <div class="row">
+        <div class="col-xs-12 col-lg-8">
+          <h2>Contato</h2>
+          <form action="#">
+            <div class="form-group">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" class="form-control" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 - Seu Nome - Projeto da Entrega II</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

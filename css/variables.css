@@ -1,0 +1,31 @@
+/* css/variables.css */
+:root {
+  /* --- Paleta de Cores (8 cores) --- */
+  --cor-primaria: #0A4D68;
+  --cor-primaria-leve: #088395;
+  --cor-secundaria: #05BFDB;
+  --cor-secundaria-leve: #00FFCA;
+  
+  --cor-neutra-clara: #F5F5F5;
+  --cor-neutra-media: #999999;
+  --cor-neutra-escura: #333333;
+  --cor-neutra-fundo: #FFFFFF;
+
+  /* --- Tipografia (5 tamanhos) --- */
+  --fonte-familia-base: 'Arial', sans-serif;
+  
+  --fonte-tam-base: 16px; /* 1rem */
+  --fonte-tam-p: 0.875rem; /* 14px */
+  --fonte-tam-m: 1rem;     /* 16px */
+  --fonte-tam-g: 1.25rem;  /* 20px */
+  --fonte-tam-gg: 1.5rem;  /* 24px */
+  --fonte-tam-xg: 2rem;    /* 32px */
+
+  /* --- Sistema de Espaçamento (Modular) --- */
+  --esp-1: 8px;   /* (8px * 1) */
+  --esp-2: 16px;  /* (8px * 2) */
+  --esp-3: 24px;  /* (8px * 3) */
+  --esp-4: 32px;  /* (8px * 4) */
+  --esp-6: 48px;  /* (8px * 6) */
+  --esp-8: 64px;  /* (8px * 8) */
+}

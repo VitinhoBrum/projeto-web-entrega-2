@@ -1,0 +1,64 @@
+/* css/layout.css */
+
+/* --- 1. Leiaute Principal (CSS Grid) --- */
+body {
+  display: grid;
+  grid-template-rows: auto 1fr auto; /* Cabeçalho, conteúdo, rodapé */
+  grid-template-columns: 100%;
+  min-height: 100vh;
+}
+
+header {
+  grid-row: 1;
+  border-bottom: 1px solid var(--cor-neutra-clara);
+}
+
+main {
+  grid-row: 2;
+}
+
+footer {
+  grid-row: 3;
+  padding: var(--esp-4) 0;
+  background-color: var(--cor-neutra-escura);
+  color: var(--cor-neutra-clara);
+}
+
+footer .container {
+  padding: 0 var(--esp-3);
+  text-align: center;
+}
+
+/* --- 2. Sistema de Grid (12 Colunas Customizado) --- */
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--esp-6) 0; /* Espaçamento vertical padrão */
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--esp-3); /* 24px de espaçamento entre colunas */
+}
+
+/* --- 3. Classes do Sistema de Colunas (Default) --- */
+/*
+  Por padrão (mobile-first), se nenhuma classe .col-xs- for definida,
+  os itens não ocuparão 12 colunas, mas sim o que for definido
+  nos breakpoints maiores. Adicionamos as .col-xs- em responsive.css
+*/
+.col-1 { grid-column: span 1; }
+.col-2 { grid-column: span 2; }
+.col-3 { grid-column: span 3; }
+.col-4 { grid-column: span 4; }
+.col-5 { grid-column: span 5; }
+.col-6 { grid-column: span 6; }
+.col-7 { grid-column: span 7; }
+.col-8 { grid-column: span 8; }
+.col-9 { grid-column: span 9; }
+.col-10 { grid-column: span 10; }
+.col-11 { grid-column: span 11; }
+.col-12 { grid-column: span 12; }
